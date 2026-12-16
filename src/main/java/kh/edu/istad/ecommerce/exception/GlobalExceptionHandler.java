@@ -1,4 +1,4 @@
-package kh.edu.istad.restfulapi.exception;
+package kh.edu.istad.ecommerce.exception;
 
 import org.springframework.http.ProblemDetail;
 import org.springframework.http.ResponseEntity;

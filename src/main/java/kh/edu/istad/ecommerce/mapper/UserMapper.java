@@ -1,10 +1,10 @@
-package kh.edu.istad.restfulapi.mapper;
+package kh.edu.istad.ecommerce.mapper;
 
 
-import kh.edu.istad.restfulapi.dto.UserCreateRequest;
-import kh.edu.istad.restfulapi.dto.UserResponse;
-import kh.edu.istad.restfulapi.dto.UserUpdateRequest;
-import kh.edu.istad.restfulapi.model.User;
+import kh.edu.istad.ecommerce.dto.UserCreateRequest;
+import kh.edu.istad.ecommerce.dto.UserResponse;
+import kh.edu.istad.ecommerce.dto.UserUpdateRequest;
+import kh.edu.istad.ecommerce.model.User;
 import org.mapstruct.BeanMapping;
 import org.mapstruct.Mapper;
 import org.mapstruct.MappingTarget;

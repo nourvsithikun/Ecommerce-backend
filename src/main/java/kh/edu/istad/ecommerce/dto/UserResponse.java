@@ -1,4 +1,4 @@
-package kh.edu.istad.restfulapi.dto;
+package kh.edu.istad.ecommerce.dto;
 
 import lombok.Builder;
 

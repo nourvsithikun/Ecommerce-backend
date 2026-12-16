@@ -1,4 +1,4 @@
-package kh.edu.istad.restfulapi;
+package kh.edu.istad.ecommerce;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

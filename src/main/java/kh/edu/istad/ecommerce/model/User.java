@@ -1,7 +1,6 @@
-package kh.edu.istad.restfulapi.model;
+package kh.edu.istad.ecommerce.model;
 
 import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;

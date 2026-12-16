@@ -1,4 +1,4 @@
-package kh.edu.istad.restfulapi.exception;
+package kh.edu.istad.ecommerce.exception;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import lombok.Builder;

@@ -1,9 +1,8 @@
-package kh.edu.istad.restfulapi.service;
+package kh.edu.istad.ecommerce.service;
 
-import kh.edu.istad.restfulapi.dto.UserCreateRequest;
-import kh.edu.istad.restfulapi.dto.UserResponse;
-import kh.edu.istad.restfulapi.dto.UserUpdateRequest;
-import kh.edu.istad.restfulapi.model.User;
+import kh.edu.istad.ecommerce.dto.UserCreateRequest;
+import kh.edu.istad.ecommerce.dto.UserResponse;
+import kh.edu.istad.ecommerce.dto.UserUpdateRequest;
 
 import java.util.List;
 import java.util.UUID;

@@ -1,8 +1,8 @@
-package kh.edu.istad.restfulapi.init;
+package kh.edu.istad.ecommerce.init;
 
 import jakarta.annotation.PostConstruct;
-import kh.edu.istad.restfulapi.model.User;
-import kh.edu.istad.restfulapi.repository.UserRepository;
+import kh.edu.istad.ecommerce.model.User;
+import kh.edu.istad.ecommerce.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Component;

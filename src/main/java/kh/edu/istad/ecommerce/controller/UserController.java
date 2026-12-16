@@ -1,10 +1,10 @@
-package kh.edu.istad.restfulapi.controller;
+package kh.edu.istad.ecommerce.controller;
 
 import jakarta.validation.Valid;
-import kh.edu.istad.restfulapi.dto.UserCreateRequest;
-import kh.edu.istad.restfulapi.dto.UserResponse;
-import kh.edu.istad.restfulapi.dto.UserUpdateRequest;
-import kh.edu.istad.restfulapi.service.UserService;
+import kh.edu.istad.ecommerce.dto.UserCreateRequest;
+import kh.edu.istad.ecommerce.dto.UserResponse;
+import kh.edu.istad.ecommerce.dto.UserUpdateRequest;
+import kh.edu.istad.ecommerce.service.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;

@@ -1,9 +1,11 @@
-package kh.edu.istad.restfulapi.model;
+package kh.edu.istad.ecommerce.model;
 
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
+
+import java.util.List;
 
 @Getter
 @Setter
@@ -23,4 +25,7 @@ public class Customer {
 
     @OneToOne
     private User user;
+
+    @OneToMany(mappedBy = "customer")
+    private List<Order> orders;
 }
